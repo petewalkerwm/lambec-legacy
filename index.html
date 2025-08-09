@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lambec Legacy</title>
+  </head>
+  <body class="bg-white">
+    <!-- Hidden Netlify forms so Netlify detects them at build time -->
+    <form name="booking" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <select name="service">
+        <option value="Wedding & Civil Celebrant"></option>
+        <option value="Funeral Officiant"></option>
+        <option value="Pastoral Care"></option>
+        <option value="Te Reo Māori & Tikanga"></option>
+        <option value="Cultural Supervision"></option>
+        <option value="Digital & AI Training"></option>
+      </select>
+      <input type="date" name="date" />
+      <input type="time" name="time" />
+      <textarea name="notes"></textarea>
+    </form>
+
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+    </form>
+    <!-- End hidden forms -->
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
